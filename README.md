@@ -1,2 +1,109 @@
-# juanci-xtreme
-Imágenes y stickers de Juanci Xtreme – LVS 1000
+# Juanci Xtreme 🐿️ — La Vuelta Sonora 1000 (LVS27)
+
+Stickers oficiales de Juanci Xtreme, anfitrión de La Vuelta Sonora 1000 · 17 al 21 de febrero de 2027 · Sonora, México.
+
+Cada sticker está en **PNG** (1024 px, fondo transparente) y **WEBP** (512 px, para WhatsApp). Para usar uno en una página o anuncio, copia su link directo de la tabla.
+
+Link directo de cualquier sticker: `https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/<carpeta>/<nombre>.png`
+
+## Avisos y saludos (9)
+
+| Sticker | Nombre | Link PNG | Link WEBP |
+|---|---|---|---|
+| <img src="stickers/1_Avisos_y_Saludos/anuncio_megafono.webp" width="96"> | anuncio megafono | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/anuncio_megafono.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/anuncio_megafono.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/aviso_serio.webp" width="96"> | aviso serio | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/aviso_serio.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/aviso_serio.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/bienvenido.webp" width="96"> | bienvenido | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/bienvenido.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/bienvenido.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/buenas_noches.webp" width="96"> | buenas noches | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/buenas_noches.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/buenas_noches.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/buenos_dias.webp" width="96"> | buenos dias | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/buenos_dias.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/buenos_dias.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/consulta_el_aviso.webp" width="96"> | consulta el aviso | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/consulta_el_aviso.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/consulta_el_aviso.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/cuenta_regresiva.webp" width="96"> | cuenta regresiva | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/cuenta_regresiva.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/cuenta_regresiva.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/duda_pregunta.webp" width="96"> | duda pregunta | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/duda_pregunta.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/duda_pregunta.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/radio_aviso.webp" width="96"> | radio aviso | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/radio_aviso.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/radio_aviso.webp) |
+
+## Inscripción y pagos (6)
+
+| Sticker | Nombre | Link PNG | Link WEBP |
+|---|---|---|---|
+| <img src="stickers/2_Inscripcion_y_Pagos/anticipo_pendiente.webp" width="96"> | anticipo pendiente | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/anticipo_pendiente.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/anticipo_pendiente.webp) |
+| <img src="stickers/2_Inscripcion_y_Pagos/documentos_pendientes.webp" width="96"> | documentos pendientes | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/documentos_pendientes.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/documentos_pendientes.webp) |
+| <img src="stickers/2_Inscripcion_y_Pagos/fecha_limite.webp" width="96"> | fecha limite | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/fecha_limite.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/fecha_limite.webp) |
+| <img src="stickers/2_Inscripcion_y_Pagos/firmar_deslinde.webp" width="96"> | firmar deslinde | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/firmar_deslinde.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/firmar_deslinde.webp) |
+| <img src="stickers/2_Inscripcion_y_Pagos/pago_aprobado.webp" width="96"> | pago aprobado | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/pago_aprobado.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/pago_aprobado.webp) |
+| <img src="stickers/2_Inscripcion_y_Pagos/subir_comprobante.webp" width="96"> | subir comprobante | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/subir_comprobante.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/2_Inscripcion_y_Pagos/subir_comprobante.webp) |
+
+## Hospedaje y viaje (4)
+
+| Sticker | Nombre | Link PNG | Link WEBP |
+|---|---|---|---|
+| <img src="stickers/3_Hospedaje_y_Viaje/asignacion_hoteles.webp" width="96"> | asignacion hoteles | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/asignacion_hoteles.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/asignacion_hoteles.webp) |
+| <img src="stickers/3_Hospedaje_y_Viaje/hospedaje.webp" width="96"> | hospedaje | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/hospedaje.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/hospedaje.webp) |
+| <img src="stickers/3_Hospedaje_y_Viaje/seleccionar_habitacion.webp" width="96"> | seleccionar habitacion | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/seleccionar_habitacion.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/seleccionar_habitacion.webp) |
+| <img src="stickers/3_Hospedaje_y_Viaje/vuelo_avion.webp" width="96"> | vuelo avion | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/vuelo_avion.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/3_Hospedaje_y_Viaje/vuelo_avion.webp) |
+
+## Ruta y navegación (11)
+
+| Sticker | Nombre | Link PNG | Link WEBP |
+|---|---|---|---|
+| <img src="stickers/4_Ruta_y_Navegacion/alto.webp" width="96"> | alto | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/alto.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/alto.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/combustible.webp" width="96"> | combustible | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/combustible.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/combustible.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/derecha.webp" width="96"> | derecha | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/derecha.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/derecha.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/esperar_barredora.webp" width="96"> | esperar barredora | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/esperar_barredora.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/esperar_barredora.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/izquierda.webp" width="96"> | izquierda | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/izquierda.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/izquierda.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/mapa_del_dia.webp" width="96"> | mapa del dia | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/mapa_del_dia.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/mapa_del_dia.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/punto_de_reunion.webp" width="96"> | punto de reunion | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/punto_de_reunion.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/punto_de_reunion.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/revisar_gps.webp" width="96"> | revisar gps | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/revisar_gps.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/revisar_gps.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/seguir_gps.webp" width="96"> | seguir gps | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/seguir_gps.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/seguir_gps.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/sigueme.webp" width="96"> | sigueme | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/sigueme.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/sigueme.webp) |
+| <img src="stickers/4_Ruta_y_Navegacion/ubicacion_compartida.webp" width="96"> | ubicacion compartida | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/ubicacion_compartida.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/4_Ruta_y_Navegacion/ubicacion_compartida.webp) |
+
+## Seguridad (17)
+
+| Sticker | Nombre | Link PNG | Link WEBP |
+|---|---|---|---|
+| <img src="stickers/5_Seguridad/bajar_presion_llantas.webp" width="96"> | bajar presion llantas | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/bajar_presion_llantas.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/bajar_presion_llantas.webp) |
+| <img src="stickers/5_Seguridad/bajar_velocidad.webp" width="96"> | bajar velocidad | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/bajar_velocidad.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/bajar_velocidad.webp) |
+| <img src="stickers/5_Seguridad/calor_extremo.webp" width="96"> | calor extremo | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/calor_extremo.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/calor_extremo.webp) |
+| <img src="stickers/5_Seguridad/emergencia.webp" width="96"> | emergencia | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/emergencia.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/emergencia.webp) |
+| <img src="stickers/5_Seguridad/falla_mecanica.webp" width="96"> | falla mecanica | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/falla_mecanica.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/falla_mecanica.webp) |
+| <img src="stickers/5_Seguridad/hidratacion.webp" width="96"> | hidratacion | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/hidratacion.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/hidratacion.webp) |
+| <img src="stickers/5_Seguridad/llanta_ponchada.webp" width="96"> | llanta ponchada | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/llanta_ponchada.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/llanta_ponchada.webp) |
+| <img src="stickers/5_Seguridad/mantener_distancia.webp" width="96"> | mantener distancia | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/mantener_distancia.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/mantener_distancia.webp) |
+| <img src="stickers/5_Seguridad/marea_baja.webp" width="96"> | marea baja | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/marea_baja.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/marea_baja.webp) |
+| <img src="stickers/5_Seguridad/no_rebasar.webp" width="96"> | no rebasar | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/no_rebasar.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/no_rebasar.webp) |
+| <img src="stickers/5_Seguridad/no_tirar_basura.webp" width="96"> | no tirar basura | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/no_tirar_basura.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/no_tirar_basura.webp) |
+| <img src="stickers/5_Seguridad/polvo_desierto.webp" width="96"> | polvo desierto | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/polvo_desierto.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/polvo_desierto.webp) |
+| <img src="stickers/5_Seguridad/precaucion.webp" width="96"> | precaucion | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/precaucion.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/precaucion.webp) |
+| <img src="stickers/5_Seguridad/primeros_auxilios.webp" width="96"> | primeros auxilios | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/primeros_auxilios.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/primeros_auxilios.webp) |
+| <img src="stickers/5_Seguridad/respetar_poblados.webp" width="96"> | respetar poblados | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/respetar_poblados.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/respetar_poblados.webp) |
+| <img src="stickers/5_Seguridad/usar_casco.webp" width="96"> | usar casco | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/usar_casco.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/usar_casco.webp) |
+| <img src="stickers/5_Seguridad/usar_cinturon.webp" width="96"> | usar cinturon | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/usar_cinturon.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/5_Seguridad/usar_cinturon.webp) |
+
+## Fiesta y celebración (12)
+
+| Sticker | Nombre | Link PNG | Link WEBP |
+|---|---|---|---|
+| <img src="stickers/6_Fiesta_y_Celebracion/agradecido.webp" width="96"> | agradecido | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/agradecido.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/agradecido.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/banderazo_salida.webp" width="96"> | banderazo salida | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/banderazo_salida.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/banderazo_salida.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/celebrando.webp" width="96"> | celebrando | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/celebrando.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/celebrando.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/felicidades.webp" width="96"> | felicidades | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/felicidades.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/felicidades.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/gracias_por_participar.webp" width="96"> | gracias por participar | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/gracias_por_participar.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/gracias_por_participar.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/grupo_listo.webp" width="96"> | grupo listo | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/grupo_listo.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/grupo_listo.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/llegada_a_meta.webp" width="96"> | llegada a meta | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/llegada_a_meta.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/llegada_a_meta.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/nos_vemos_en_la_salida.webp" width="96"> | nos vemos en la salida | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/nos_vemos_en_la_salida.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/nos_vemos_en_la_salida.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/nos_vemos_pronto.webp" width="96"> | nos vemos pronto | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/nos_vemos_pronto.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/nos_vemos_pronto.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/pirotecnia.webp" width="96"> | pirotecnia | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/pirotecnia.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/pirotecnia.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/selfie_grupal.webp" width="96"> | selfie grupal | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/selfie_grupal.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/selfie_grupal.webp) |
+| <img src="stickers/6_Fiesta_y_Celebracion/vamos_con_todo.webp" width="96"> | vamos con todo | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/vamos_con_todo.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/6_Fiesta_y_Celebracion/vamos_con_todo.webp) |
+
+## Temporada (2)
+
+| Sticker | Nombre | Link PNG | Link WEBP |
+|---|---|---|---|
+| <img src="stickers/7_Temporada/felices_fiestas.webp" width="96"> | felices fiestas | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/7_Temporada/felices_fiestas.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/7_Temporada/felices_fiestas.webp) |
+| <img src="stickers/7_Temporada/feliz_ano_nuevo.webp" width="96"> | feliz ano nuevo | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/7_Temporada/feliz_ano_nuevo.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/7_Temporada/feliz_ano_nuevo.webp) |
+
+## Widget "Juanci dice"
+
+`stickers/juanci_megafono.png` es la versión chica (360 px) que usa el widget del iPhone. No la borres ni le cambies el nombre.
+
+Total: 61 stickers.
