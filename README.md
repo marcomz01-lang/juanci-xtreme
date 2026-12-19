@@ -106,6 +106,6 @@ Link directo de cualquier sticker: `https://raw.githubusercontent.com/marcomz01-
 
 ## Widget "Juanci dice"
 
-`stickers/juanci_megafono.png` es la versión chica (360 px) que usa el widget del iPhone. No la borres ni le cambies el nombre.
+`stickers/juanci_megafono.png` (widget "Juanci dice") y `stickers/juanci_pendientes.png` (widget "Pendientes LVS27") son versiones chicas (360 px) que usan los widgets del iPhone. No las borres ni les cambies el nombre.
 
 Total: 63 stickers.
