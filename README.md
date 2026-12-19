@@ -6,10 +6,12 @@ Cada sticker está en **PNG** (1024 px, fondo transparente) y **WEBP** (512 px, 
 
 Link directo de cualquier sticker: `https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/<carpeta>/<nombre>.png`
 
-## Avisos y saludos (9)
+## Avisos y saludos (11)
 
 | Sticker | Nombre | Link PNG | Link WEBP |
 |---|---|---|---|
+| <img src="stickers/1_Avisos_y_Saludos/alerta_mensaje_importante.webp" width="96"> | alerta mensaje importante | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/alerta_mensaje_importante.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/alerta_mensaje_importante.webp) |
+| <img src="stickers/1_Avisos_y_Saludos/alerta_video_importante.webp" width="96"> | alerta video importante | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/alerta_video_importante.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/alerta_video_importante.webp) |
 | <img src="stickers/1_Avisos_y_Saludos/anuncio_megafono.webp" width="96"> | anuncio megafono | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/anuncio_megafono.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/anuncio_megafono.webp) |
 | <img src="stickers/1_Avisos_y_Saludos/aviso_serio.webp" width="96"> | aviso serio | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/aviso_serio.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/aviso_serio.webp) |
 | <img src="stickers/1_Avisos_y_Saludos/bienvenido.webp" width="96"> | bienvenido | [PNG](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/bienvenido.png) | [WEBP](https://raw.githubusercontent.com/marcomz01-lang/juanci-xtreme/main/stickers/1_Avisos_y_Saludos/bienvenido.webp) |
@@ -104,6 +106,6 @@ Link directo de cualquier sticker: `https://raw.githubusercontent.com/marcomz01-
 
 ## Widget "Juanci dice"
 
-`stickers/juanci_megafono.png` (widget "Juanci dice") y `stickers/juanci_pendientes.png` (widget "Pendientes LVS27") son versiones chicas (360 px) que usan los widgets del iPhone. No las borres ni les cambies el nombre.
+`stickers/juanci_megafono.png` es la versión chica (360 px) que usa el widget del iPhone. No la borres ni le cambies el nombre.
 
-Total: 61 stickers.
+Total: 63 stickers.
